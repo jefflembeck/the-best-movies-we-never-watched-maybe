@@ -13,7 +13,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Comedy
 
-- **Notable:** Criterion Collection · Sight & Sound #72 · RT 94% · IMDB #186
+- **Notable:** Criterion Collection · Sight & Sound #72 · RT 94% · IMDB #190
 
 
 ### #14: Klaus (2019)
@@ -23,10 +23,10 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Comedy
 
-- **Notable:** RT 95% · IMDB #194
+- **Notable:** RT 95% · IMDB #192
 
 
-### #20: The Incredibles (2004)
+### #19: The Incredibles (2004)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 55m
 - **Black and White:** false
@@ -36,7 +36,7 @@ This is the list of movies!
 - **Notable:** RT 97% · IMDB #207
 
 
-### #21: The Iron Giant (1999)
+### #20: The Iron Giant (1999)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 26m
 - **Black and White:** false
@@ -46,274 +46,284 @@ This is the list of movies!
 - **Notable:** RT 96% · IMDB #237
 
 
-### #23: Planet of the Apes (1968)
+### #22: Planet of the Apes (1968)
 - **MPAA Rating:** G
 - **Runtime:** 1h 52m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Adventure, Sci-Fi
 
-- **Notable:** Sight & Sound #95 · RT 86% · IMDB #314
+- **Notable:** Sight & Sound #95 · RT 86% · IMDB #320
 
 
-### #24: In the Mood for Love (2000)
+### #23: In the Mood for Love (2000)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 38m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Drama, Romance
 
-- **Notable:** Criterion Collection · Sight & Sound #5 · RT 92% · IMDB #332
+- **Notable:** Criterion Collection · Sight & Sound #5 · RT 92% · IMDB #335
 
 
-### #25: 2001: A Space Odyssey (1968)
+### #24: 2001: A Space Odyssey (1968)
 - **MPAA Rating:** G
 - **Runtime:** 2h 29m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Adventure, Sci-Fi
 
-- **Notable:** Criterion Collection · Sight & Sound #6 · AFI #15 · RT 90% · IMDB #87
+- **Notable:** Criterion Collection · Sight & Sound #6 · AFI #15 · RT 90% · IMDB #84
 
 
-### #26: Singin' in the Rain (1952)
+### #25: Singin' in the Rain (1952)
 - **MPAA Rating:** G
 - **Runtime:** 1h 43m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Comedy, Musical, Romance
 
-- **Notable:** Sight & Sound #10 · AFI #5 · RT 100% · IMDB #129
+- **Notable:** Sight & Sound #10 · AFI #5 · RT 100% · IMDB #130
 
 
-### #29: Castle in the Sky (1986)
+### #28: Castle in the Sky (1986)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 4m
 - **Black and White:** false
 - **Animated:** true
 - **Genre:** Animation, Adventure, Family
 
-- **Notable:** Criterion Collection · RT 96% · IMDB #324
+- **Notable:** Criterion Collection · RT 96% · IMDB #328
 
 
-### #30: The Sound of Music (1965)
+### #29: The Sound of Music (1965)
 - **MPAA Rating:** G
 - **Runtime:** 2h 52m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Biography, Drama, Family
 
-- **Notable:** AFI #40 · RT 83% · IMDB #228
+- **Notable:** AFI #40 · RT 83% · IMDB #230
 
 
-### #31: Like Stars on Earth (2007)
+### #30: Like Stars on Earth (2007)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 42m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Drama, Family
 
-- **Notable:** RT 93% · IMDB #147
+- **Notable:** RT 93% · IMDB #146
 
 
-### #33: E.T. the Extra-Terrestrial (1982)
+### #32: E.T. the Extra-Terrestrial (1982)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 55m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Adventure, Family, Sci-Fi
 
-- **Notable:** AFI #24 · RT 99% · IMDB #302
+- **Notable:** AFI #24 · RT 99% · IMDB #308
 
 
-### #35: The Princess Bride (1987)
+### #34: The Princess Bride (1987)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 38m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Adventure, Comedy, Family
 
-- **Notable:** RT 96% · IMDB #238
+- **Notable:** RT 96% · IMDB #240
 
 
-### #36: The Wizard of Oz (1939)
+### #35: The Wizard of Oz (1939)
 - **MPAA Rating:** G
 - **Runtime:** 1h 42m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Adventure, Family, Fantasy
 
-- **Notable:** Sight & Sound #108 · AFI #10 · RT 98% · IMDB #185
+- **Notable:** Sight & Sound #108 · AFI #10 · RT 98% · IMDB #188
 
 
-### #39: Annie Hall (1977)
+### #38: Annie Hall (1977)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 33m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Comedy, Romance
 
-- **Notable:** Sight & Sound #243 · AFI #35 · RT 97% · IMDB #342
+- **Notable:** Sight & Sound #243 · AFI #35 · RT 97% · IMDB #352
 
 
-### #40: Rocky (1976)
+### #39: Rocky (1976)
 - **MPAA Rating:** PG
 - **Runtime:** 2h
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Drama, Sport
 
-- **Notable:** AFI #57 · RT 93% · IMDB #164
+- **Notable:** AFI #57 · RT 93% · IMDB #166
 
 
-### #42: The Father (2020)
+### #41: The Father (2020)
 - **MPAA Rating:** PG-13
 - **Runtime:** 1h 37m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Drama, Mystery
 
-- **Notable:** RT 98% · IMDB #188
+- **Notable:** RT 98% · IMDB #189
 
 
-### #43: Ben-Hur (1959)
+### #42: Ben-Hur (1959)
 - **MPAA Rating:** G
 - **Runtime:** 3h 32m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Adventure, Drama
 
-- **Notable:** AFI #100 · RT 87% · IMDB #233
+- **Notable:** AFI #100 · RT 87% · IMDB #236
 
 
-### #44: City Lights (1931)
+### #43: City Lights (1931)
 - **MPAA Rating:** G
 - **Runtime:** 1h 27m
 - **Black and White:** true
 - **Animated:** false
 - **Genre:** Comedy, Drama, Romance
 
-- **Notable:** Sight & Sound #36 · AFI #11 · RT 95% · IMDB #89
+- **Notable:** Sight & Sound #36 · AFI #11 · RT 95% · IMDB #88
 
 
-### #45: Modern Times (1936)
+### #44: Modern Times (1936)
 - **MPAA Rating:** G
 - **Runtime:** 1h 27m
 - **Black and White:** true
 - **Animated:** false
 - **Genre:** Comedy, Drama, Romance
 
-- **Notable:** Sight & Sound #78 · AFI #78 · RT 98% · IMDB #71
+- **Notable:** Sight & Sound #78 · AFI #78 · RT 98% · IMDB #70
 
 
-### #46: Cinema Paradiso (1988)
+### #45: Cinema Paradiso (1988)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 54m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Drama, Romance
 
-- **Notable:** RT 91% · IMDB #67
+- **Notable:** RT 91% · IMDB #66
 
 
-### #47: Amadeus (1984)
+### #46: Amadeus (1984)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 40m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Biography, Drama, Music
 
-- **Notable:** RT 90% · IMDB #72
+- **Notable:** RT 90% · IMDB #71
 
 
-### #48: Jaws (1975)
+### #47: Jaws (1975)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 4m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Adventure, Horror, Thriller
 
-- **Notable:** Sight & Sound #104 · AFI #56 · RT 97% · IMDB #163
+- **Notable:** Sight & Sound #104 · AFI #56 · RT 97% · IMDB #165
 
 
-### #50: All the President's Men (1976)
+### #49: All the President's Men (1976)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 18m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Drama, History, Thriller
 
-- **Notable:** AFI #77 · RT 94% · IMDB #499
+- **Notable:** AFI #77 · RT 94%
 
 
-### #51: The Sting (1973)
+### #50: The Sting (1973)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 9m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Comedy, Crime, Drama
 
-- **Notable:** RT 93% · IMDB #170
+- **Notable:** RT 93% · IMDB #171
 
 
-### #52: The Graduate (1967)
+### #51: The Graduate (1967)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 46m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Comedy, Drama, Romance
 
-- **Notable:** AFI #17 · RT 87% · IMDB #275
+- **Notable:** AFI #17 · RT 87% · IMDB #279
 
 
-### #53: Captain Phillips (2013)
+### #52: Captain Phillips (2013)
 - **MPAA Rating:** PG-13
 - **Runtime:** 2h 14m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Action, Biography, Crime
 
-- **Notable:** Sight & Sound #211 · RT 93% · IMDB #380
+- **Notable:** Sight & Sound #211 · RT 93% · IMDB #388
 
 
-### #54: A Separation (2011)
+### #53: A Separation (2011)
 - **MPAA Rating:** PG-13
 - **Runtime:** 2h 3m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** NYT #33 · RT 99% · IMDB #130
+- **Notable:** NYT #33 · RT 99% · IMDB #131
 
 
-### #56: Top Gun: Maverick (2022)
+### #55: Top Gun: Maverick (2022)
 - **MPAA Rating:** PG-13
 - **Runtime:** 2h 10m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Action, Drama
 
-- **Notable:** RT 96% · IMDB #114
+- **Notable:** RT 96% · IMDB #113
 
 
-### #60: The Avengers (2012)
+### #59: The Avengers (2012)
 - **MPAA Rating:** PG-13
 - **Runtime:** 2h 23m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Action, Sci-Fi
 
-- **Notable:** RT 91% · IMDB #187
+- **Notable:** RT 91% · IMDB #193
 
 
-### #61: Guardians of the Galaxy (2014)
+### #60: Guardians of the Galaxy (2014)
 - **MPAA Rating:** PG-13
 - **Runtime:** 2h 1m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Action, Adventure, Comedy
 
-- **Notable:** RT 91% · IMDB #193
+- **Notable:** RT 91% · IMDB #196
+
+
+### #61: The Martian (2015)
+- **MPAA Rating:** PG-13
+- **Runtime:** 2h 24m
+- **Black and White:** false
+- **Animated:** false
+- **Genre:** Adventure, Drama, Sci-Fi
+
+- **Notable:** RT 91% · IMDB #204
 
 
 ### #62: Crouching Tiger, Hidden Dragon (2000)
@@ -323,7 +333,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure, Drama
 
-- **Notable:** Criterion Collection · RT 98% · IMDB #341
+- **Notable:** Criterion Collection · RT 98% · IMDB #443
 
 
 ### #63: Princess Mononoke (1997)
@@ -333,7 +343,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Fantasy
 
-- **Notable:** RT 93% · IMDB #93
+- **Notable:** RT 93% · IMDB #91
 
 
 ### #64: The Great Dictator (1940)
@@ -343,7 +353,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Drama, War
 
-- **Notable:** RT 92% · IMDB #101
+- **Notable:** RT 92% · IMDB #100
 
 
 ### #65: The Elephant Man (1980)
@@ -353,7 +363,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama
 
-- **Notable:** RT 91% · IMDB #174
+- **Notable:** RT 91% · IMDB #177
 
 
 ### #66: Interstellar (2014)
@@ -373,7 +383,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure, Drama
 
-- **Notable:** RT 92% · IMDB #64
+- **Notable:** RT 92% · IMDB #60
 
 
 ### #68: The Dark Knight Rises (2012)
@@ -383,7 +393,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Crime, Drama
 
-- **Notable:** RT 87% · IMDB #49
+- **Notable:** RT 87% · IMDB #47
 
 
 ### #69: Ford v Ferrari (2019)
@@ -393,7 +403,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Biography, Drama
 
-- **Notable:** RT 92% · IMDB #172
+- **Notable:** RT 92% · IMDB #175
 
 
 ### #70: Hamilton (2020)
@@ -403,7 +413,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama, History
 
-- **Notable:** RT 98% · IMDB #230
+- **Notable:** RT 98% · IMDB #227
 
 
 ### #71: Rear Window (1954)
@@ -413,7 +423,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery, Thriller
 
-- **Notable:** Sight & Sound #38 · AFI #48 · RT 98% · IMDB #48
+- **Notable:** Sight & Sound #38 · AFI #48 · RT 98% · IMDB #67
 
 
 ### #72: Catch Me If You Can (2002)
@@ -423,7 +433,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Crime, Drama
 
-- **Notable:** RT 96% · IMDB #137
+- **Notable:** RT 96% · IMDB #138
 
 
 ### #73: Batman Begins (2005)
@@ -453,7 +463,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Sport
 
-- **Notable:** RT 90% · IMDB #162
+- **Notable:** RT 90% · IMDB #164
 
 
 ### #76: Casino Royale (2006)
@@ -463,7 +473,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure, Thriller
 
-- **Notable:** RT 94% · IMDB #215
+- **Notable:** RT 94% · IMDB #217
 
 
 ### #77: Hotel Rwanda (2004)
@@ -473,7 +483,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama, History
 
-- **Notable:** RT 91% · IMDB #196
+- **Notable:** RT 91% · IMDB #198
 
 
 ### #78: The Sixth Sense (1999)
@@ -503,7 +513,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Romance, War
 
-- **Notable:** AFI #6 · RT 90% · IMDB #155
+- **Notable:** AFI #6 · RT 90% · IMDB #157
 
 
 ### #81: Barry Lyndon (1975)
@@ -513,7 +523,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Drama, War
 
-- **Notable:** Criterion Collection · Sight & Sound #45 · RT 78% · IMDB #257
+- **Notable:** Criterion Collection · Sight & Sound #45 · RT 78% · IMDB #262
 
 
 ### #82: Dr. Strangelove or: How I learned to Stop Worrying and Love the Bomb (1964)
@@ -523,7 +533,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, War
 
-- **Notable:** Criterion Collection · Sight & Sound #196 · AFI #39 · RT 98% · IMDB #90
+- **Notable:** Criterion Collection · Sight & Sound #196 · AFI #39 · RT 98% · IMDB #89
 
 
 ### #84: Vertigo (1958)
@@ -533,7 +543,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Mystery, Romance, Thriller
 
-- **Notable:** Sight & Sound #2 · AFI #9 · RT 93% · IMDB #133
+- **Notable:** Sight & Sound #2 · AFI #9 · RT 93% · IMDB #134
 
 
 ### #86: The Dark Knight (2008)
@@ -553,7 +563,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Drama
 
-- **Notable:** RT 100% · IMDB #70
+- **Notable:** RT 100% · IMDB #69
 
 
 ### #89: Forrest Gump (1994)
@@ -573,7 +583,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure, Sci-Fi
 
-- **Notable:** RT 91% · IMDB #100
+- **Notable:** RT 91% · IMDB #99
 
 
 ### #91: Lawrence of Arabia (1962)
@@ -593,7 +603,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Drama, War
 
-- **Notable:** AFI #36 · RT 96% · IMDB #239
+- **Notable:** AFI #36 · RT 96% · IMDB #243
 
 
 ### #94: Jai Bhim (2021)
@@ -603,7 +613,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama
 
-- **Notable:** RT 100% · IMDB #66
+- **Notable:** RT 100% · IMDB #64
 
 
 ### #96: Citizen Kane (1941)
@@ -613,7 +623,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery
 
-- **Notable:** Sight & Sound #3 · AFI #1 · RT 99% · IMDB #131
+- **Notable:** Sight & Sound #3 · AFI #1 · RT 99% · IMDB #132
 
 
 ### #97: Casablanca (1942)
@@ -623,7 +633,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Romance, War
 
-- **Notable:** Sight & Sound #63 · AFI #3 · RT 99% · IMDB #46
+- **Notable:** Sight & Sound #63 · AFI #3 · RT 99% · IMDB #45
 
 
 ### #98: Dances with Wolves (1990)
@@ -633,7 +643,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Drama, Western
 
-- **Notable:** Criterion Collection · Sight & Sound #17 · RT 87% · IMDB #272
+- **Notable:** Criterion Collection · Sight & Sound #17 · RT 87% · IMDB #276
 
 
 ### #99: Titanic (1997)
@@ -643,7 +653,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Romance
 
-- **Notable:** AFI #83 · RT 88% · IMDB #192
+- **Notable:** AFI #83 · RT 88% · IMDB #195
 
 
 ### #100: Your Name. (2016)
@@ -653,7 +663,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Drama, Fantasy
 
-- **Notable:** RT 98% · IMDB #84
+- **Notable:** RT 98% · IMDB #82
 
 
 ### #101: Grave of the Fireflies (1988)
@@ -663,7 +673,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Drama, War
 
-- **Notable:** Criterion Collection · Sight & Sound #225 · RT 100% · IMDB #62
+- **Notable:** Criterion Collection · Sight & Sound #225 · RT 100% · IMDB #57
 
 
 ### #102: It's a Wonderful Life (1946)
@@ -683,7 +693,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Biography, Drama
 
-- **Notable:** RT 89% · IMDB #141
+- **Notable:** RT 89% · IMDB #137
 
 
 ### #104: Memories of Murder (2003)
@@ -693,7 +703,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Mystery
 
-- **Notable:** Criterion Collection · NYT #99 · RT 95% · IMDB #234
+- **Notable:** Criterion Collection · NYT #99 · RT 95% · IMDB #235
 
 
 ### #105: Once Upon a Time in the West (1968)
@@ -703,7 +713,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Western
 
-- **Notable:** AFI #73 · RT 96% · IMDB #60
+- **Notable:** AFI #73 · RT 96% · IMDB #61
 
 
 ### #106: 12th Fail (2023)
@@ -713,7 +723,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama
 
-- **Notable:** RT 91% · IMDB #68
+- **Notable:** RT 91% · IMDB #85
 
 
 ### #107: Spartacus (1960)
@@ -723,7 +733,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Biography, Drama
 
-- **Notable:** AFI #81 · RT 93% · IMDB #469
+- **Notable:** AFI #81 · RT 93% · IMDB #480
 
 
 ### #108: The Man Who Shot Liberty Valance (1962)
@@ -733,7 +743,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Western
 
-- **Notable:** Sight & Sound #108 · RT 95% · IMDB #466
+- **Notable:** Sight & Sound #108 · RT 95% · IMDB #469
 
 
 ### #109: Come and See (1985)
@@ -743,7 +753,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Thriller, War
 
-- **Notable:** Sight & Sound #104 · RT 89% · IMDB #244
+- **Notable:** Sight & Sound #104 · RT 89% · IMDB #245
 
 
 ### #110: The Night of the Hunter (1955)
@@ -753,7 +763,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Film-Noir
 
-- **Notable:** Sight & Sound #25 · RT 93% · IMDB #481
+- **Notable:** Sight & Sound #25 · RT 93%
 
 
 ### #111: Persona (1966)
@@ -763,7 +773,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Thriller
 
-- **Notable:** Criterion Collection · Sight & Sound #18 · RT 91% · IMDB #405
+- **Notable:** Criterion Collection · Sight & Sound #18 · RT 91% · IMDB #412
 
 
 ### #112: Mad Max: Fury Road (2015)
@@ -773,7 +783,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure, Sci-Fi
 
-- **Notable:** Sight & Sound #196 · NYT #11 · RT 97% · IMDB #138
+- **Notable:** Sight & Sound #196 · NYT #11 · RT 97% · IMDB #140
 
 
 ### #113: Get Out (2017)
@@ -783,7 +793,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Horror, Mystery, Thriller
 
-- **Notable:** Sight & Sound #95 · RT 98% · IMDB #337
+- **Notable:** Sight & Sound #95 · RT 98% · IMDB #345
 
 
 ### #114: The Grand Budapest Hotel (2014)
@@ -793,7 +803,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Drama
 
-- **Notable:** NYT #22 · RT 92% · IMDB #146
+- **Notable:** NYT #22 · RT 92% · IMDB #148
 
 
 ### #115: Whiplash (2014)
@@ -813,7 +823,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** RT 92% · IMDB #105
+- **Notable:** RT 92% · IMDB #103
 
 
 ### #117: 1917 (2019)
@@ -833,7 +843,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Drama
 
-- **Notable:** RT 75% · IMDB #42
+- **Notable:** RT 75% · IMDB #41
 
 
 ### #119: Room (2015)
@@ -843,7 +853,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Thriller
 
-- **Notable:** RT 93% · IMDB #182
+- **Notable:** RT 93% · IMDB #187
 
 
 ### #120: Three Billboards Outside Ebbing, Missouri (2017)
@@ -853,7 +863,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Crime, Drama
 
-- **Notable:** RT 90% · IMDB #169
+- **Notable:** RT 90% · IMDB #173
 
 
 ### #121: The King's Speech (2010)
@@ -863,7 +873,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama, History
 
-- **Notable:** RT 94% · IMDB #217
+- **Notable:** RT 94% · IMDB #221
 
 
 ### #122: Before Sunset (2004)
@@ -873,7 +883,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Romance
 
-- **Notable:** NYT #49 · RT 94% · IMDB #220
+- **Notable:** NYT #49 · RT 94% · IMDB #218
 
 
 ### #123: The Great Escape (1963)
@@ -883,7 +893,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Drama, Thriller
 
-- **Notable:** RT 94% · IMDB #178
+- **Notable:** RT 94% · IMDB #179
 
 
 ### #124: North by Northwest (1959)
@@ -893,7 +903,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Drama, Mystery
 
-- **Notable:** Sight & Sound #45 · AFI #55 · RT 97% · IMDB #116
+- **Notable:** Sight & Sound #45 · AFI #55 · RT 97% · IMDB #150
 
 
 ### #125: Paths of Glory (1957)
@@ -913,10 +923,20 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Film-Noir
 
-- **Notable:** AFI #31 · RT 99% · IMDB #431
+- **Notable:** AFI #31 · RT 99% · IMDB #441
 
 
-### #127: Parasite (2019)
+### #127: To Be or Not to Be (1942)
+- **MPAA Rating:** Approved
+- **Runtime:** 1h 39m
+- **Black and White:** false
+- **Animated:** false
+- **Genre:** Comedy, Romance, War
+
+- **Notable:** RT 96% · IMDB #243
+
+
+### #128: Parasite (2019)
 - **MPAA Rating:** R
 - **Runtime:** 2h 12m
 - **Black and White:** false
@@ -926,54 +946,44 @@ This is the list of movies!
 - **Notable:** Criterion Collection · Sight & Sound #90 · NYT #1 · RT 99% · IMDB #39
 
 
-### #128: Portrait of a Lady on Fire (2019)
+### #129: Portrait of a Lady on Fire (2019)
 - **MPAA Rating:** R
 - **Runtime:** 2h 2m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Drama, Romance
 
-- **Notable:** Criterion Collection · Sight & Sound #30 · RT 97% · IMDB #427
+- **Notable:** Criterion Collection · Sight & Sound #30 · RT 97% · IMDB #432
 
 
-### #129: 12 Years a Slave (2013)
+### #130: 12 Years a Slave (2013)
 - **MPAA Rating:** R
 - **Runtime:** 2h 14m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Biography, Drama, History
 
-- **Notable:** NYT #51 · RT 95% · IMDB #158
+- **Notable:** NYT #51 · RT 95% · IMDB #162
 
 
-### #130: Spotlight (2015)
+### #131: Spotlight (2015)
 - **MPAA Rating:** R
 - **Runtime:** 2h 9m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Biography, Crime, Drama
 
-- **Notable:** NYT #66 · RT 97% · IMDB #175
+- **Notable:** NYT #66 · RT 97% · IMDB #178
 
 
-### #131: Gone Girl (2014)
+### #132: Gone Girl (2014)
 - **MPAA Rating:** R
 - **Runtime:** 2h 29m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Drama, Mystery, Thriller
 
-- **Notable:** NYT #64 · RT 88% · IMDB #139
-
-
-### #132: Logan (2017)
-- **MPAA Rating:** R
-- **Runtime:** 2h 17m
-- **Black and White:** false
-- **Animated:** false
-- **Genre:** Action, Drama, Sci-Fi
-
-- **Notable:** RT 93% · IMDB #149
+- **Notable:** NYT #64 · RT 88% · IMDB #141
 
 
 ### #133: Incendies (2010)
@@ -983,17 +993,17 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery, War
 
-- **Notable:** RT 91% · IMDB #136
+- **Notable:** RT 91% · IMDB #135
 
 
-### #134: Her (2013)
+### #134: Logan (2017)
 - **MPAA Rating:** R
-- **Runtime:** 2h 6m
+- **Runtime:** 2h 17m
 - **Black and White:** false
 - **Animated:** false
-- **Genre:** Drama, Romance, Sci-Fi
+- **Genre:** Action, Drama, Sci-Fi
 
-- **Notable:** RT 95% · IMDB #218
+- **Notable:** RT 93% · IMDB #151
 
 
 ### #135: Rush (2013)
@@ -1003,7 +1013,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama, Sport
 
-- **Notable:** RT 88% · IMDB #173
+- **Notable:** RT 88% · IMDB #176
 
 
 ### #136: Eternal Sunshine of the Spotless Mind (2004)
@@ -1023,7 +1033,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Drama, Mystery
 
-- **Notable:** Criterion Collection · NYT #43 · RT 82% · IMDB #88
+- **Notable:** Criterion Collection · NYT #43 · RT 82% · IMDB #86
 
 
 ### #138: Memento (2000)
@@ -1033,7 +1043,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery, Thriller
 
-- **Notable:** Criterion Collection · NYT #62 · RT 94% · IMDB #53
+- **Notable:** Criterion Collection · NYT #62 · RT 94% · IMDB #50
 
 
 ### #139: Pan's Labyrinth (2006)
@@ -1053,7 +1063,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Thriller
 
-- **Notable:** Sight & Sound #225 · RT 73% · IMDB #495
+- **Notable:** Sight & Sound #225 · RT 73%
 
 
 ### #141: Kill Bill: Vol. 1 (2003)
@@ -1063,7 +1073,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Crime, Thriller
 
-- **Notable:** RT 85% · IMDB #96
+- **Notable:** RT 85% · IMDB #95
 
 
 ### #142: Slumdog Millionaire (2008)
@@ -1073,7 +1083,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Romance
 
-- **Notable:** RT 92% · IMDB #205
+- **Notable:** RT 92% · IMDB #209
 
 
 ### #143: The Apartment (1960)
@@ -1083,7 +1093,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Drama, Romance
 
-- **Notable:** Sight & Sound #54 · AFI #80 · RT 93% · IMDB #160
+- **Notable:** Sight & Sound #54 · AFI #80 · RT 93% · IMDB #159
 
 
 ### #144: To Kill a Mockingbird (1962)
@@ -1093,7 +1103,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama
 
-- **Notable:** AFI #25 · RT 93% · IMDB #156
+- **Notable:** AFI #25 · RT 93% · IMDB #160
 
 
 ### #145: Sunset Boulevard (1950)
@@ -1103,7 +1113,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Film-Noir
 
-- **Notable:** Sight & Sound #78 · AFI #16 · RT 98% · IMDB #98
+- **Notable:** Sight & Sound #78 · AFI #16 · RT 98% · IMDB #96
 
 
 ### #146: On the Waterfront (1954)
@@ -1113,7 +1123,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Thriller
 
-- **Notable:** AFI #19 · RT 99% · IMDB #284
+- **Notable:** AFI #19 · RT 99% · IMDB #287
 
 
 ### #147: 12 Angry Men (1957)
@@ -1133,7 +1143,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Mystery
 
-- **Notable:** RT 100% · IMDB #157
+- **Notable:** RT 100% · IMDB #156
 
 
 ### #149: Stalker (1979)
@@ -1143,7 +1153,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Sci-Fi
 
-- **Notable:** Criterion Collection · Sight & Sound #43 · RT 100% · IMDB #384
+- **Notable:** Criterion Collection · Sight & Sound #43 · RT 100% · IMDB #386
 
 
 ### #150: 8½ (1963)
@@ -1153,7 +1163,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** Criterion Collection · Sight & Sound #31 · RT 97% · IMDB #419
+- **Notable:** Criterion Collection · Sight & Sound #31 · RT 97% · IMDB #428
 
 
 ### #151: The Wolf of Wall Street (2013)
@@ -1163,7 +1173,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Comedy, Crime
 
-- **Notable:** NYT #20 · RT 79% · IMDB #91
+- **Notable:** NYT #20 · RT 79% · IMDB #90
 
 
 ### #152: Oppenheimer (2023)
@@ -1173,7 +1183,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama, History
 
-- **Notable:** NYT #65 · RT 93% · IMDB #108
+- **Notable:** NYT #65 · RT 93% · IMDB #104
 
 
 ### #153: Django Unchained (2012)
@@ -1193,7 +1203,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery
 
-- **Notable:** RT 100% · IMDB #190
+- **Notable:** RT 100% · IMDB #182
 
 
 ### #155: The Battle of Algiers (1966)
@@ -1213,7 +1223,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Mystery
 
-- **Notable:** RT 81% · IMDB #111
+- **Notable:** RT 81% · IMDB #110
 
 
 ### #157: It Happened One Night (1934)
@@ -1223,7 +1233,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Romance
 
-- **Notable:** AFI #46 · RT 98% · IMDB #371
+- **Notable:** AFI #46 · RT 98% · IMDB #375
 
 
 ### #158: The 400 Blows (1959)
@@ -1233,7 +1243,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama
 
-- **Notable:** Criterion Collection · Sight & Sound #50 · RT 99% · IMDB #415
+- **Notable:** Criterion Collection · Sight & Sound #50 · RT 99% · IMDB #422
 
 
 ### #159: Mulholland Drive (2001)
@@ -1243,7 +1253,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery, Thriller
 
-- **Notable:** Sight & Sound #8 · RT 84% · IMDB #306
+- **Notable:** Sight & Sound #8 · RT 84% · IMDB #313
 
 
 ### #160: No Country for Old Men (2007)
@@ -1253,7 +1263,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Thriller
 
-- **Notable:** NYT #6 · RT 93% · IMDB #99
+- **Notable:** NYT #6 · RT 93% · IMDB #98
 
 
 ### #161: City of God (2002)
@@ -1273,7 +1283,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Romance
 
-- **Notable:** NYT #41 · RT 90% · IMDB #85
+- **Notable:** NYT #41 · RT 90% · IMDB #116
 
 
 ### #163: The Lives of Others (2006)
@@ -1283,7 +1293,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery, Thriller
 
-- **Notable:** NYT #48 · RT 92% · IMDB #79
+- **Notable:** NYT #48 · RT 92% · IMDB #77
 
 
 ### #164: The Pianist (2002)
@@ -1293,7 +1303,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama, Music
 
-- **Notable:** RT 95% · IMDB #43
+- **Notable:** RT 95% · IMDB #42
 
 
 ### #165: Three Colors: Red (1994)
@@ -1303,7 +1313,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery, Romance
 
-- **Notable:** Criterion Collection · RT 100% · IMDB #381
+- **Notable:** Criterion Collection · RT 100% · IMDB #461
 
 
 ### #166: The Silence of the Lambs (1991)
@@ -1326,17 +1336,7 @@ This is the list of movies!
 - **Notable:** RT 87% · IMDB #38
 
 
-### #168: Reservoir Dogs (1992)
-- **MPAA Rating:** R
-- **Runtime:** 1h 39m
-- **Black and White:** false
-- **Animated:** false
-- **Genre:** Crime, Thriller
-
-- **Notable:** RT 90% · IMDB #78
-
-
-### #169: American History X (1998)
+### #168: American History X (1998)
 - **MPAA Rating:** R
 - **Runtime:** 1h 59m
 - **Black and White:** false
@@ -1346,6 +1346,16 @@ This is the list of movies!
 - **Notable:** RT 84% · IMDB #36
 
 
+### #169: Reservoir Dogs (1992)
+- **MPAA Rating:** R
+- **Runtime:** 1h 39m
+- **Black and White:** false
+- **Animated:** false
+- **Genre:** Crime, Thriller
+
+- **Notable:** RT 90% · IMDB #101
+
+
 ### #170: Fargo (1996)
 - **MPAA Rating:** R
 - **Runtime:** 1h 38m
@@ -1353,7 +1363,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Thriller
 
-- **Notable:** RT 95% · IMDB #159
+- **Notable:** RT 95% · IMDB #161
 
 
 ### #171: Before Sunrise (1995)
@@ -1363,7 +1373,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Drama, Romance
 
-- **Notable:** RT 100% · IMDB #199
+- **Notable:** RT 100% · IMDB #201
 
 
 ### #172: Léon: The Professional (1994)
@@ -1383,7 +1393,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama
 
-- **Notable:** RT 90% · IMDB #161
+- **Notable:** RT 90% · IMDB #163
 
 
 ### #174: This Is Spinal Tap (1984)
@@ -1393,7 +1403,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Music
 
-- **Notable:** Criterion Collection · RT 98% · IMDB #452
+- **Notable:** Criterion Collection · RT 98% · IMDB #462
 
 
 ### #175: Stand by Me (1986)
@@ -1403,7 +1413,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Comedy, Drama
 
-- **Notable:** RT 92% · IMDB #180
+- **Notable:** RT 92% · IMDB #185
 
 
 ### #176: Some Like It Hot (1959)
@@ -1413,7 +1423,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Music, Romance
 
-- **Notable:** Sight & Sound #38 · AFI #22 · RT 95% · IMDB #168
+- **Notable:** Sight & Sound #38 · AFI #22 · RT 95% · IMDB #170
 
 
 ### #177: All About Eve (1950)
@@ -1423,7 +1433,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** Sight & Sound #211 · AFI #28 · RT 99% · IMDB #255
+- **Notable:** Sight & Sound #211 · AFI #28 · RT 99% · IMDB #259
 
 
 ### #178: Double Indemnity (1944)
@@ -1433,7 +1443,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Film-Noir
 
-- **Notable:** Sight & Sound #196 · AFI #29 · RT 97% · IMDB #183
+- **Notable:** Sight & Sound #196 · AFI #29 · RT 97% · IMDB #186
 
 
 ### #179: The Third Man (1949)
@@ -1443,7 +1453,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Film-Noir, Mystery
 
-- **Notable:** Sight & Sound #63 · RT 99% · IMDB #267
+- **Notable:** Sight & Sound #63 · RT 99% · IMDB #273
 
 
 ### #180: Yojimbo (1961)
@@ -1453,7 +1463,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Drama, Thriller
 
-- **Notable:** Criterion Collection · RT 96% · IMDB #265
+- **Notable:** Criterion Collection · RT 96% · IMDB #268
 
 
 ### #181: Rashomon (1950)
@@ -1463,7 +1473,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama, Mystery
 
-- **Notable:** Criterion Collection · Sight & Sound #41 · RT 98% · IMDB #266
+- **Notable:** Criterion Collection · Sight & Sound #41 · RT 98% · IMDB #271
 
 
 ### #182: There Will Be Blood (2007)
@@ -1473,7 +1483,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** Sight & Sound #122 · NYT #3 · RT 91% · IMDB #120
+- **Notable:** Sight & Sound #122 · NYT #3 · RT 91% · IMDB #121
 
 
 ### #183: Inglourious Basterds (2009)
@@ -1483,7 +1493,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Drama, War
 
-- **Notable:** NYT #14 · RT 89% · IMDB #50
+- **Notable:** NYT #14 · RT 89% · IMDB #48
 
 
 ### #184: The Departed (2006)
@@ -1523,7 +1533,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama, History
 
-- **Notable:** RT 90% · IMDB #140
+- **Notable:** RT 90% · IMDB #142
 
 
 ### #188: Goodfellas (1990)
@@ -1563,7 +1573,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Western
 
-- **Notable:** AFI #68 · RT 96% · IMDB #132
+- **Notable:** AFI #68 · RT 96% · IMDB #133
 
 
 ### #192: Good Will Hunting (1997)
@@ -1573,7 +1583,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Romance
 
-- **Notable:** RT 97% · IMDB #57
+- **Notable:** RT 97% · IMDB #53
 
 
 ### #193: Terminator 2: Judgment Day (1991)
@@ -1623,7 +1633,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** RT 87% · IMDB #73
+- **Notable:** RT 87% · IMDB #72
 
 
 ### #198: Blade Runner (1982)
@@ -1633,7 +1643,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Drama, Sci-Fi
 
-- **Notable:** Sight & Sound #54 · AFI #97 · RT 89% · IMDB #153
+- **Notable:** Sight & Sound #54 · AFI #97 · RT 89% · IMDB #155
 
 
 ### #199: The Thing (1982)
@@ -1653,7 +1663,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, War
 
-- **Notable:** AFI #86 · RT 89% · IMDB #184
+- **Notable:** AFI #86 · RT 89% · IMDB #242
 
 
 ### #201: The Terminator (1984)
@@ -1663,7 +1673,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure, Sci-Fi
 
-- **Notable:** RT 100% · IMDB #145
+- **Notable:** RT 100% · IMDB #147
 
 
 ### #202: Full Metal Jacket (1987)
@@ -1683,7 +1693,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** AFI #23 · RT 100% · IMDB #399
+- **Notable:** AFI #23 · RT 100% · IMDB #413
 
 
 ### #204: The Treasure of the Sierra Madre (1948)
@@ -1693,7 +1703,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Drama, Western
 
-- **Notable:** AFI #38 · RT 100% · IMDB #269
+- **Notable:** AFI #38 · RT 100% · IMDB #272
 
 
 ### #205: The Gold Rush (1925)
@@ -1703,7 +1713,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Adventure, Comedy, Drama
 
-- **Notable:** AFI #58 · RT 98% · IMDB #352
+- **Notable:** AFI #58 · RT 98% · IMDB #355
 
 
 ### #206: Wild Strawberries (1957)
@@ -1713,7 +1723,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Romance
 
-- **Notable:** Criterion Collection · Sight & Sound #108 · RT 94% · IMDB #359
+- **Notable:** Criterion Collection · Sight & Sound #108 · RT 94% · IMDB #365
 
 
 ### #207: The Seventh Seal (1957)
@@ -1723,7 +1733,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Fantasy
 
-- **Notable:** Criterion Collection · Sight & Sound #136 · RT 93% · IMDB #252
+- **Notable:** Criterion Collection · Sight & Sound #136 · RT 93% · IMDB #255
 
 
 ### #208: Bicycle Thieves (1948)
@@ -1733,7 +1743,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** Criterion Collection · Sight & Sound #41 · RT 99% · IMDB #224
+- **Notable:** Criterion Collection · Sight & Sound #41 · RT 99% · IMDB #229
 
 
 ### #209: Pulp Fiction (1994)
@@ -1753,7 +1763,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Crime, Drama
 
-- **Notable:** Sight & Sound #169 · RT 84% · IMDB #86
+- **Notable:** Sight & Sound #169 · RT 84% · IMDB #83
 
 
 ### #211: Saving Private Ryan (1998)
@@ -1773,7 +1783,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama, War
 
-- **Notable:** RT 76% · IMDB #80
+- **Notable:** RT 76% · IMDB #78
 
 
 ### #213: The Shining (1980)
@@ -1783,7 +1793,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Horror
 
-- **Notable:** Criterion Collection · Sight & Sound #88 · RT 83% · IMDB #56
+- **Notable:** Criterion Collection · Sight & Sound #88 · RT 83% · IMDB #54
 
 
 ### #214: Paris, Texas (1984)
@@ -1793,7 +1803,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** Sight & Sound #185 · RT 95% · IMDB #322
+- **Notable:** Sight & Sound #185 · RT 95% · IMDB #325
 
 
 ### #215: Brazil (1985)
@@ -1803,7 +1813,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Sci-Fi, Thriller
 
-- **Notable:** Criterion Collection · RT 98% · IMDB #488
+- **Notable:** Criterion Collection · RT 98% · IMDB #499
 
 
 ### #216: Aliens (1986)
@@ -1813,7 +1823,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure, Horror
 
-- **Notable:** RT 94% · IMDB #59
+- **Notable:** RT 94% · IMDB #58
 
 
 ### #217: Das Boot (1981)
@@ -1823,7 +1833,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, War
 
-- **Notable:** RT 98% · IMDB #126
+- **Notable:** RT 98% · IMDB #128
 
 
 ### #218: Die Hard (1988)
@@ -1833,7 +1843,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Thriller
 
-- **Notable:** RT 94% · IMDB #106
+- **Notable:** RT 94% · IMDB #108
 
 
 ### #219: Taxi Driver (1976)
@@ -1853,7 +1863,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Horror, Sci-Fi
 
-- **Notable:** Sight & Sound #146 · RT 93% · IMDB #41
+- **Notable:** Sight & Sound #146 · RT 93% · IMDB #56
 
 
 ### #221: Monty Python's Life of Brian (1979)
@@ -1863,7 +1873,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy
 
-- **Notable:** Criterion Collection · RT 96% · IMDB #242
+- **Notable:** Criterion Collection · RT 96% · IMDB #249
 
 
 ### #222: The Best Years of Our Lives (1946)
@@ -1883,7 +1893,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Drama
 
-- **Notable:** AFI #26 · RT 85% · IMDB #343
+- **Notable:** AFI #26 · RT 85% · IMDB #351
 
 
 ### #224: Ikiru (1952)
@@ -1903,7 +1913,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** Sight & Sound #185 · RT 82% · IMDB #254
+- **Notable:** Sight & Sound #185 · RT 82% · IMDB #260
 
 
 ### #226: The Green Mile (1999)
@@ -1933,7 +1943,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama
 
-- **Notable:** RT 79% · IMDB #81
+- **Notable:** RT 79% · IMDB #79
 
 
 ### #229: Apocalypse Now (1979)
@@ -1943,7 +1953,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery, War
 
-- **Notable:** Criterion Collection · Sight & Sound #19 · AFI #30 · RT 90% · IMDB #63
+- **Notable:** Criterion Collection · Sight & Sound #19 · AFI #30 · RT 90% · IMDB #62
 
 
 ### #230: Chinatown (1974)
@@ -1953,7 +1963,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Mystery, Thriller
 
-- **Notable:** Criterion Collection · Sight & Sound #146 · AFI #21 · RT 98% · IMDB #198
+- **Notable:** Criterion Collection · Sight & Sound #146 · AFI #21 · RT 98% · IMDB #202
 
 
 ### #231: A Clockwork Orange (1971)
@@ -1963,7 +1973,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Sci-Fi
 
-- **Notable:** Criterion Collection · Sight & Sound #243 · AFI #70 · RT 86% · IMDB #110
+- **Notable:** Criterion Collection · Sight & Sound #243 · AFI #70 · RT 86% · IMDB #111
 
 
 ### #232: One Flew Over the Cuckoo's Nest (1975)
@@ -1983,7 +1993,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** AFI #64 · RT 91% · IMDB #278
+- **Notable:** AFI #64 · RT 91% · IMDB #339
 
 
 ### #234: The Wages of Fear (1953)
@@ -2003,7 +2013,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Biography, Drama, Sport
 
-- **Notable:** Sight & Sound #129 · AFI #4 · RT 92% · IMDB #191
+- **Notable:** Sight & Sound #129 · AFI #4 · RT 92% · IMDB #194
 
 
 ### #236: Once Upon a Time in America (1984)
@@ -2013,7 +2023,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Drama
 
-- **Notable:** Sight & Sound #157 · RT 86% · IMDB #103
+- **Notable:** Sight & Sound #157 · RT 86% · IMDB #105
 
 
 ### #237: The Godfather (1972)
@@ -2033,7 +2043,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Western
 
-- **Notable:** RT 92% · IMDB #171
+- **Notable:** RT 92% · IMDB #172
 
 
 ### #239: The Passion of Joan of Arc (1928)
@@ -2053,7 +2063,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Drama
 
-- **Notable:** Criterion Collection · Sight & Sound #20 · RT 100% · IMDB #44
+- **Notable:** Criterion Collection · Sight & Sound #20 · RT 100% · IMDB #43
 
 
 ### #241: Schindler's List (1993)
@@ -2073,7 +2083,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, War
 
-- **Notable:** Criterion Collection · Sight & Sound #211 · AFI #53 · RT 86% · IMDB #197
+- **Notable:** Criterion Collection · Sight & Sound #211 · AFI #53 · RT 86% · IMDB #199
 
 
 ### #243: The Godfather Part II (1974)
@@ -2093,7 +2103,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama, Horror, Mystery
 
-- **Notable:** Sight & Sound #31 · AFI #14 · RT 97% · IMDB #45
+- **Notable:** Sight & Sound #31 · AFI #14 · RT 97% · IMDB #44
 
 
 ### #245: The Good, the Bad and the Ugly (1966)
@@ -2113,7 +2123,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure, Comedy
 
-- **Notable:** Sight & Sound #95 · AFI #18 · RT 92% · IMDB #406
+- **Notable:** Sight & Sound #95 · AFI #18 · RT 92% · IMDB #416
 
 
 ### #247: The Kid (1921)
@@ -2123,7 +2133,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Comedy, Drama, Family
 
-- **Notable:** RT 100% · IMDB #259
+- **Notable:** RT 100% · IMDB #264
 
 
 ### #248: M (1931)
@@ -2133,7 +2143,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Crime, Mystery, Thriller
 
-- **Notable:** Criterion Collection · Sight & Sound #36 · RT 100% · IMDB #181
+- **Notable:** Criterion Collection · Sight & Sound #36 · RT 100% · IMDB #184
 
 
 ### #249: Metropolis (1927)
@@ -2153,7 +2163,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Drama
 
-- **Notable:** RT 78% · IMDB #82
+- **Notable:** RT 78% · IMDB #81
 
 
 ## Watched
@@ -2165,7 +2175,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Comedy
 
-- **Notable:** RT 98% · IMDB #83
+- **Notable:** RT 98% · IMDB #80
 
 
 ### #2: WALL·E (2008)
@@ -2175,7 +2185,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Family
 
-- **Notable:** NYT #34 · RT 95% · IMDB #55
+- **Notable:** NYT #34 · RT 95% · IMDB #52
 
 
 ### #3: Ratatouille (2007)
@@ -2185,7 +2195,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Comedy
 
-- **Notable:** NYT #73 · RT 96% · IMDB #148
+- **Notable:** NYT #73 · RT 96% · IMDB #149
 
 
 ### #4: Finding Nemo (2003)
@@ -2205,7 +2215,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Comedy
 
-- **Notable:** RT 96% · IMDB #142
+- **Notable:** RT 96% · IMDB #143
 
 
 ### #6: Toy Story (1995)
@@ -2215,7 +2225,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Comedy
 
-- **Notable:** AFI #99 · RT 100% · IMDB #77
+- **Notable:** AFI #99 · RT 100% · IMDB #75
 
 
 ### #7: The Lion King (1994)
@@ -2235,7 +2245,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Comedy
 
-- **Notable:** RT 96% · IMDB #236
+- **Notable:** RT 96% · IMDB #239
 
 
 ### #10: Spider-Man: Into the Spider-Verse (2018)
@@ -2245,7 +2255,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Action, Adventure
 
-- **Notable:** RT 97% · IMDB #61
+- **Notable:** RT 97% · IMDB #59
 
 
 ### #11: Coco (2017)
@@ -2255,7 +2265,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Drama
 
-- **Notable:** RT 97% · IMDB #65
+- **Notable:** RT 97% · IMDB #63
 
 
 ### #12: How to Train Your Dragon (2010)
@@ -2265,7 +2275,7 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Action, Adventure
 
-- **Notable:** RT 99% · IMDB #152
+- **Notable:** RT 99% · IMDB #154
 
 
 ### #13: Inside Out (2015)
@@ -2275,60 +2285,50 @@ This is the list of movies!
 - **Animated:** true
 - **Genre:** Animation, Adventure, Comedy
 
-- **Notable:** RT 98% · IMDB #151
+- **Notable:** RT 98% · IMDB #152
 
 
-### #15: The Wild Robot (2024)
-- **MPAA Rating:** PG
-- **Runtime:** 1h 42m
-- **Black and White:** false
-- **Animated:** true
-- **Genre:** Animation, Adventure, Family
-
-- **Notable:** RT 96% · IMDB #204
-
-
-### #16: Zootopia (2016)
+### #15: Zootopia (2016)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 48m
 - **Black and White:** false
 - **Animated:** true
 - **Genre:** Animation, Action, Adventure
 
-- **Notable:** RT 98% · IMDB #225
+- **Notable:** RT 98% · IMDB #228
 
 
-### #17: Spider-Man: Across the Spider-Verse (2023)
+### #16: Spider-Man: Across the Spider-Verse (2023)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 20m
 - **Black and White:** false
 - **Animated:** true
 - **Genre:** Animation, Action, Adventure
 
-- **Notable:** RT 95% · IMDB #51
+- **Notable:** RT 95% · IMDB #46
 
 
-### #18: Up (2009)
+### #17: Up (2009)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 36m
 - **Black and White:** false
 - **Animated:** true
 - **Genre:** Animation, Adventure, Comedy
 
-- **Notable:** NYT #50 · RT 98% · IMDB #74
+- **Notable:** NYT #50 · RT 98% · IMDB #73
 
 
-### #19: Howl's Moving Castle (2004)
+### #18: Howl's Moving Castle (2004)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 59m
 - **Black and White:** false
 - **Animated:** true
 - **Genre:** Animation, Adventure, Family
 
-- **Notable:** RT 88% · IMDB #128
+- **Notable:** RT 88% · IMDB #129
 
 
-### #22: Spirited Away (2001)
+### #21: Spirited Away (2001)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 4m
 - **Black and White:** false
@@ -2338,37 +2338,37 @@ This is the list of movies!
 - **Notable:** Criterion Collection · Sight & Sound #75 · NYT #9 · RT 96% · IMDB #26
 
 
-### #27: The Truman Show (1998)
+### #26: The Truman Show (1998)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 43m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Comedy, Drama
 
-- **Notable:** RT 94% · IMDB #95
+- **Notable:** RT 94% · IMDB #94
 
 
-### #28: Groundhog Day (1993)
+### #27: Groundhog Day (1993)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 41m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Comedy, Drama, Fantasy
 
-- **Notable:** RT 94% · IMDB #216
+- **Notable:** RT 94% · IMDB #220
 
 
-### #32: Raiders of the Lost Ark (1981)
+### #31: Raiders of the Lost Ark (1981)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 55m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Action, Adventure
 
-- **Notable:** Sight & Sound #211 · AFI #66 · RT 94% · IMDB #58
+- **Notable:** Sight & Sound #211 · AFI #66 · RT 94% · IMDB #55
 
 
-### #34: Back to the Future (1985)
+### #33: Back to the Future (1985)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 56m
 - **Black and White:** false
@@ -2378,7 +2378,7 @@ This is the list of movies!
 - **Notable:** RT 93% · IMDB #34
 
 
-### #37: Star Wars: Episode V - The Empire Strikes Back (1980)
+### #36: Star Wars: Episode V - The Empire Strikes Back (1980)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 4m
 - **Black and White:** false
@@ -2388,27 +2388,27 @@ This is the list of movies!
 - **Notable:** RT 93% · IMDB #17
 
 
-### #38: Star Wars: Episode VI - Return of the Jedi (1983)
+### #37: Star Wars: Episode VI - Return of the Jedi (1983)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 11m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Action, Adventure, Fantasy
 
-- **Notable:** RT 83% · IMDB #75
+- **Notable:** RT 83% · IMDB #74
 
 
-### #41: Monty Python and the Holy Grail (1975)
+### #40: Monty Python and the Holy Grail (1975)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 31m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Adventure, Comedy, Fantasy
 
-- **Notable:** RT 92% · IMDB #125
+- **Notable:** RT 92% · IMDB #174
 
 
-### #49: Star Wars: Episode IV - A New Hope (1977)
+### #48: Star Wars: Episode IV - A New Hope (1977)
 - **MPAA Rating:** PG
 - **Runtime:** 2h 1m
 - **Black and White:** false
@@ -2418,7 +2418,7 @@ This is the list of movies!
 - **Notable:** Sight & Sound #225 · AFI #13 · RT 94% · IMDB #22
 
 
-### #55: Inception (2010)
+### #54: Inception (2010)
 - **MPAA Rating:** PG-13
 - **Runtime:** 2h 28m
 - **Black and White:** false
@@ -2428,27 +2428,27 @@ This is the list of movies!
 - **Notable:** NYT #55 · RT 87% · IMDB #9
 
 
-### #57: Avengers: Infinity War (2018)
+### #56: Avengers: Infinity War (2018)
 - **MPAA Rating:** PG-13
 - **Runtime:** 2h 29m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Action, Adventure, Sci-Fi
 
-- **Notable:** RT 85% · IMDB #54
+- **Notable:** RT 85% · IMDB #51
 
 
-### #58: Harry Potter and the Deathly Hallows: Part 2 (2011)
+### #57: Harry Potter and the Deathly Hallows: Part 2 (2011)
 - **MPAA Rating:** PG-13
 - **Runtime:** 2h 10m
 - **Black and White:** false
 - **Animated:** false
 - **Genre:** Adventure, Family, Fantasy
 
-- **Notable:** RT 96% · IMDB #143
+- **Notable:** RT 96% · IMDB #145
 
 
-### #59: Spider-Man: No Way Home (2021)
+### #58: Spider-Man: No Way Home (2021)
 - **MPAA Rating:** PG-13
 - **Runtime:** 2h 28m
 - **Black and White:** false
@@ -2465,7 +2465,7 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure, Sci-Fi
 
-- **Notable:** RT 94% · IMDB #52
+- **Notable:** RT 94% · IMDB #49
 
 
 ### #85: The Lord of the Rings: The Fellowship of the Ring (2001)
@@ -2505,4 +2505,4 @@ This is the list of movies!
 - **Animated:** false
 - **Genre:** Action, Adventure
 
-- **Notable:** RT 84% · IMDB #113
+- **Notable:** RT 84% · IMDB #114
