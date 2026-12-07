@@ -6,16 +6,6 @@ This is the list of movies!
 
 *250 films sorted by accessibility — most appropriate for a preteen first.*
 
-### #9: My Neighbor Totoro (1988)
-- **MPAA Rating:** G
-- **Runtime:** 1h 26m
-- **Black and White:** false
-- **Animated:** true
-- **Genre:** Animation, Adventure, Comedy
-
-- **Notable:** Criterion Collection · Sight & Sound #72 · RT 94% · IMDB #190
-
-
 ### #14: Klaus (2019)
 - **MPAA Rating:** PG
 - **Runtime:** 1h 36m
@@ -2246,6 +2236,16 @@ This is the list of movies!
 - **Genre:** Animation, Adventure, Comedy
 
 - **Notable:** RT 96% · IMDB #239
+
+
+### #9: My Neighbor Totoro (1988)
+- **MPAA Rating:** G
+- **Runtime:** 1h 26m
+- **Black and White:** false
+- **Animated:** true
+- **Genre:** Animation, Adventure, Comedy
+
+- **Notable:** Criterion Collection · Sight & Sound #72 · RT 94% · IMDB #190
 
 
 ### #10: Spider-Man: Into the Spider-Verse (2018)
